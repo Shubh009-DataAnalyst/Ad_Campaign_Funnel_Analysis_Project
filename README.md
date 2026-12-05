@@ -404,5 +404,5 @@ Ad_Campaign_Funnel_Analysis_Project/
 
 ## Author
 
-**Shubham Bhatt** | Aspiring Data Analyst
+**Shubham Bhatt** | Aspiring Data Analyst <br>
 GitHub: [Shubh009-DataAnalyst](https://github.com/Shubh009-DataAnalyst)
